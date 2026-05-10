@@ -1,0 +1,47 @@
+{
+  "id": "architecture",
+  "name": "Architecture",
+  "description": "Terms for planning, tendering, construction supervision, defects, and site notes.",
+  "names": {
+    "de": "Architektur"
+  },
+  "descriptions": {
+    "de": "Begriffe für Planung, Ausschreibung, Bauleitung, Mängel und Baustellennotizen."
+  },
+  "icon": "ruler",
+  "version": "1.0.0",
+  "author": "TypeWhisper",
+  "requiresCommercialLicense": true,
+  "terms": [
+    "HOAI",
+    "Leistungsverzeichnis",
+    "Ausführungsplanung",
+    "Entwurfsplanung",
+    "Genehmigungsplanung",
+    "Bauleitung",
+    "Mängel",
+    "Mängelanzeige",
+    "Aufmaß",
+    "Statik",
+    "Bauherr",
+    "Bauherrin",
+    "Bauantrag",
+    "Brandschutz",
+    "Tragwerksplanung",
+    "Bauüberwachung",
+    "Kostenberechnung",
+    "Kostenschätzung",
+    "Vergabe",
+    "Nachtrag",
+    "Abnahme",
+    "Baubesprechung",
+    "Baustellenprotokoll",
+    "Detailplanung",
+    "Werkplanung",
+    "Fassade",
+    "Grundriss",
+    "Schnitt",
+    "Ansicht",
+    "Raumbuch"
+  ]
+}

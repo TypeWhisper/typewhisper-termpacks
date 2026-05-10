@@ -1,0 +1,47 @@
+{
+  "id": "real-estate",
+  "name": "Real Estate",
+  "description": "Terms for property descriptions, viewings, offers, and client communication.",
+  "names": {
+    "de": "Immobilien"
+  },
+  "descriptions": {
+    "de": "Begriffe für Exposés, Besichtigungen, Angebote und Kundenkommunikation."
+  },
+  "icon": "house",
+  "version": "1.0.0",
+  "author": "TypeWhisper",
+  "requiresCommercialLicense": true,
+  "terms": [
+    "Exposé",
+    "Grundbuch",
+    "Energieausweis",
+    "Wohnfläche",
+    "Nutzfläche",
+    "Käufer",
+    "Verkäufer",
+    "Besichtigung",
+    "Provision",
+    "Kaufvertrag",
+    "Notartermin",
+    "Maklervertrag",
+    "Objektbeschreibung",
+    "Lagebeschreibung",
+    "Kaufpreis",
+    "Nebenkosten",
+    "Hausgeld",
+    "Teilungserklärung",
+    "Flurstück",
+    "Gemarkung",
+    "Bodenrichtwert",
+    "Mietrendite",
+    "Eigentumswohnung",
+    "Mehrfamilienhaus",
+    "Einbauküche",
+    "Sanierungsstau",
+    "Modernisierung",
+    "Kaltmiete",
+    "Warmmiete",
+    "Mietspiegel"
+  ]
+}

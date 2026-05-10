@@ -1,0 +1,47 @@
+{
+  "id": "legal",
+  "name": "Legal",
+  "description": "Terms for legal dictation drafts, notes, correspondence, and procedural vocabulary.",
+  "names": {
+    "de": "Jura"
+  },
+  "descriptions": {
+    "de": "Begriffe für juristische Diktatentwürfe, Notizen, Korrespondenz und Verfahrensvokabular."
+  },
+  "icon": "scale.3d",
+  "version": "1.0.0",
+  "author": "TypeWhisper",
+  "requiresCommercialLicense": true,
+  "terms": [
+    "Mandat",
+    "Mandantin",
+    "Mandant",
+    "Schriftsatz",
+    "Klageschrift",
+    "Klageerwiderung",
+    "Frist",
+    "Vollmacht",
+    "Anspruch",
+    "DSGVO",
+    "Vergleich",
+    "Beschluss",
+    "Verfügung",
+    "Beweisantrag",
+    "Begründung",
+    "Rechtsmittel",
+    "Berufung",
+    "Revision",
+    "Widerspruch",
+    "Mahnbescheid",
+    "Urteil",
+    "Gerichtsvollzieher",
+    "Gegenseite",
+    "außergerichtlich",
+    "Vertragsrecht",
+    "Arbeitsrecht",
+    "Mietrecht",
+    "Datenschutz",
+    "Haftung",
+    "Verjährung"
+  ]
+}
